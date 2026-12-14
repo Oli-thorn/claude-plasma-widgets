@@ -60,7 +60,7 @@ On Fedora: `sudo dnf install jq util-linux libnotify`. On Arch: `sudo pacman -S 
 ## Install
 
 ```bash
-git clone <this repo's URL> claude-widgets
+git clone https://github.com/Oli-thorn/claude-plasma-widgets.git claude-widgets
 cd claude-widgets
 ./install.sh
 ```

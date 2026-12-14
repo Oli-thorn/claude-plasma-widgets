@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "local.claudestatus",
+        "Name": "Claude Status",
+        "Description": "Pixel crab + one-line status of what Claude Code is doing",
+        "Icon": "utilities-terminal",
+        "Category": "System Information",
+        "License": "MIT",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

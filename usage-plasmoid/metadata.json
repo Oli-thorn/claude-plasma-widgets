@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "local.claudeusage",
+        "Name": "Claude Usage",
+        "Description": "5-hour and weekly Claude usage bars with time-left estimates",
+        "Icon": "utilities-system-monitor",
+        "Category": "System Information",
+        "License": "MIT",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
